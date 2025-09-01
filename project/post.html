@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Post - Clarity</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-container">
+        <div class="nav-brand">
+          <h2>Clarity</h2>
+        </div>
+        <div class="nav-menu">
+          <a href="index.html" class="nav-link">Home</a>
+          <a href="about.html" class="nav-link">About</a>
+          <a href="contact.html" class="nav-link">Contact</a>
+          <button class="theme-toggle" id="themeToggle">
+            <i class="fas fa-moon"></i>
+          </button>
+        </div>
+        <div class="hamburger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <main class="post-main">
+      <article class="post-article">
+        <div class="container">
+          <!-- Post Header -->
+          <header class="post-header">
+            <div class="post-meta">
+              <span class="post-date" id="postDate">December 15, 2024</span>
+              <span class="post-author" id="postAuthor">Alex Johnson</span>
+            </div>
+            <h1 class="post-title" id="postTitle">
+              The Future of Artificial Intelligence in Web Development
+            </h1>
+            <div class="post-tags" id="postTags">
+              <span class="tag">AI</span>
+              <span class="tag">Tech</span>
+              <span class="tag">Web Dev</span>
+            </div>
+          </header>
+
+          <!-- Featured Image -->
+          <div class="post-image">
+            <img
+              id="postImage"
+              src="https://images.pexels.com/photos/3861969/pexels-photo-3861969.jpeg?auto=compress&cs=tinysrgb&w=1200&h=600&fit=crop"
+              alt="AI and Web Development"
+            />
+          </div>
+
+          <!-- Post Content -->
+          <div class="post-content" id="postContent">
+            <p class="lead">
+              Artificial Intelligence is revolutionizing the way we approach web
+              development, from automated code generation to intelligent user
+              experience optimization.
+            </p>
+
+            <h2>The Current Landscape</h2>
+            <p>
+              Today's web development ecosystem is rapidly evolving with
+              AI-powered tools that enhance productivity and creativity.
+              Developers are leveraging machine learning algorithms to create
+              more intelligent and responsive web applications.
+            </p>
+
+            <blockquote>
+              "AI is not replacing developers; it's empowering them to build
+              better experiences faster than ever before."
+            </blockquote>
+
+            <h3>Key Areas of Impact</h3>
+            <ul>
+              <li>
+                <strong>Code Generation:</strong> AI assistants help write
+                cleaner, more efficient code
+              </li>
+              <li>
+                <strong>User Experience:</strong> Personalized content and
+                intelligent recommendations
+              </li>
+              <li>
+                <strong>Performance Optimization:</strong> Automated
+                optimization based on user behavior
+              </li>
+              <li>
+                <strong>Testing:</strong> AI-powered testing frameworks that
+                adapt to changes
+              </li>
+            </ul>
+
+            <h3>Code Example</h3>
+            <pre><code>// AI-powered component optimization
+function OptimizedComponent({ data }) {
+  const memoizedData = useMemo(() => {
+    return data.filter(item => item.active);
+  }, [data]);
+  
+  return (
+    &lt;div className="optimized-container"&gt;
+      {memoizedData.map(item => (
+        &lt;Card key={item.id} data={item} /&gt;
+      ))}
+    &lt;/div&gt;
+  );
+}</code></pre>
+
+            <h2>Looking Ahead</h2>
+            <p>
+              The future holds even more exciting possibilities as AI continues
+              to mature. We can expect more sophisticated tools that understand
+              context, anticipate needs, and provide intelligent suggestions
+              throughout the development process.
+            </p>
+
+            <p>
+              As we move forward, the key is to embrace these technologies while
+              maintaining the human creativity and problem-solving skills that
+              make great developers.
+            </p>
+          </div>
+
+          <!-- Related Posts -->
+          <section class="related-posts">
+            <h3>Related Posts</h3>
+            <div class="related-grid" id="relatedPosts">
+              <!-- Related posts will be generated by JavaScript -->
+            </div>
+          </section>
+
+          <!-- Comments Section -->
+          <section class="comments-section">
+            <h3>Comments</h3>
+            <div class="comment-form">
+              <input
+                type="text"
+                id="commentName"
+                placeholder="Your name"
+                class="comment-input"
+              />
+              <textarea
+                id="commentText"
+                placeholder="Share your thoughts..."
+                class="comment-textarea"
+              ></textarea>
+              <button id="submitComment" class="submit-btn">
+                Post Comment
+              </button>
+            </div>
+            <div class="comments-list" id="commentsList">
+              <!-- Comments will be loaded here -->
+            </div>
+          </section>
+        </div>
+      </article>
+    </main>
+
+    <!-- Scroll to Top Button -->
+    <button class="scroll-top" id="scrollTopBtn">
+      <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-section">
+            <h3>Clarity</h3>
+            <p>A minimalist approach to modern blogging</p>
+          </div>
+          <div class="footer-section">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-section">
+            <h4>Follow Us</h4>
+            <div class="social-links">
+              <a
+                href="https://github.com/raghav4444"
+                class="social-link"
+                target="_blank"
+                ><i class="fab fa-github"></i
+              ></a>
+              <a
+                href="https://www.linkedin.com/in/raghvendra-singh4444"
+                class="social-link"
+                target="_blank"
+                ><i class="fab fa-linkedin"></i
+              ></a>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 Clarity. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/theme.js"></script>
+    <script src="js/comments.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
